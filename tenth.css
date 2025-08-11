@@ -1,0 +1,121 @@
+html{
+	scroll-behavior: smooth;
+}
+body{
+	margin: 0;
+	padding: 0;
+}
+.firstdiv{
+	display: inline-block;
+}
+
+.firstul{
+	margin: 0;
+	padding: 0;
+	background-color:bisque;
+	list-style-type: none;
+	text-align: center;
+}
+.aval{
+	display: inline-block;
+	padding: 20px;
+	margin: 20px;
+	
+}
+li a{
+	color: black;
+	text-decoration: none;
+}
+a:hover{
+	text-decoration: line-through;
+	color: rgba(86, 5, 5, 0.84);
+	font-size: 20px;
+}
+a:active{
+	color: rgba(54, 22, 90, 0.8);
+}
+a:visited{
+	color: rgba(200, 142, 9, 0.8);
+}
+.ezafe{
+	background-image: url(pictures/pngtree-sunny-kitchen-window-with-wooden-table-and-fresh-ingredients-for-mockups-picture-image_15844233.jpg);
+	background-attachment: fixed;
+	height: 700px;
+}
+h2{
+	margin: 20px;
+	padding: 10px;
+	text-align: center;
+	text-shadow: 10px 10px 10px black;
+}
+.p1{
+	margin: 10px;
+	padding: 5px;
+	text-align: justify;
+}
+h3{
+	margin: 20px;
+	padding: 10px;
+	text-align: center;
+	
+}
+.div2{
+	background-color:floralwhite;
+}
+.phistory{
+	margin: 15px;
+	padding: 10px;
+}
+.div3{
+	display: inline-block;
+	background-color: burlywood;
+}
+.classh3{
+	text-shadow: 3px -3px 5px black;
+}
+.secondul{
+	display: flex;
+ list-style-type: none;
+}
+.secondli{
+	display: inline-block;
+	text-align: center;
+	border: 1px solid burlywood;
+	border-radius: 10%;
+	box-shadow: -8px -8px 20px gray;
+	padding: 10px;
+	margin: 10px;
+}
+.pserv{
+	margin: 10px;
+	padding: 10px;
+	text-align: justify;
+}
+.lastul{
+	background-color: white;
+	list-style-type: none;
+	display: inline-block;
+	border: 1px solid lightgray;
+	border-radius: 20%;
+	box-shadow: 10px 10px 20px gray;
+	margin: 20px;
+	padding: 15px;
+}
+footer{
+	background-color: blanchedalmond;
+    text-align: center;
+}
+.social{
+	display: inline-block;
+	text-align: center;
+}
+.end{
+	padding: 10px;
+	text-decoration: none;
+	border: 2px solid lightpink;
+	border-radius: 60%;
+	color: black;
+}
+.lastdiv{
+	margin: 30px;
+}	
